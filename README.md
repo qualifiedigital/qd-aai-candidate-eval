@@ -1,30 +1,30 @@
-# Qualified Digital — Applied AI Candidate Evaluations
+# Qualified Digital: Applied AI Candidate Evaluations
 
-*Good morning, engineer.*
+Good morning, agent.
 
-**Your mission, should you choose to accept it**, is to select **one** of the four assignments below and build a working, AI-powered web application in **4 hours or less**.
+Your mission, should you choose to accept it, is to pick **one** of the four assignments below and build a working AI-powered web app in **4 hours or less**.
 
-Unlike certain IMF briefings, this repository will *not* self-destruct in five seconds—and you are fully encouraged to use AI-assisted development tools along the way. Just keep your API keys out of the repo, prioritize a sharp working solution over feature sprawl, and document your tradeoffs honestly.
+Unlike an actual Mission: Impossible briefing, this repo will not self-destruct in five seconds. Feel free to use whatever language, framework, models, and AI coding tools you like. We aren't looking for a polished commercial product. We just want to see something real that works, along with how you thought through the problem.
 
-## Choose Your Mission (Pick 1 of 4)
+## Pick One Assignment
 
-1. [Intelligent Web Experience Auditor](./assignments/01-intelligent-web-experience-auditor.md) — Maximum 4 hours
-2. [AI-Powered Engineering Impact Analyzer](./assignments/02-ai-powered-engineering-impact-analyzer.md) — Maximum 4 hours
-3. [Intelligent Design-to-Web Assistant](./assignments/03-intelligent-design-to-web-assistant.md) — Maximum 4 hours
-4. [AI-Powered Incident Investigation](./assignments/04-ai-powered-incident-investigation.md) — Maximum 4 hours
+1. [Intelligent Web Experience Auditor](./assignments/01-intelligent-web-experience-auditor.md) (4 hours max)
+2. [AI-Powered Engineering Impact Analyzer](./assignments/02-ai-powered-engineering-impact-analyzer.md) (4 hours max)
+3. [Intelligent Design-to-Web Assistant](./assignments/03-intelligent-design-to-web-assistant.md) (4 hours max)
+4. [AI-Powered Incident Investigation](./assignments/04-ai-powered-incident-investigation.md) (4 hours max)
 
-## Before You Start
+## Before You Dive In
 
-- Read the [Submission Guidelines](./SUBMISSION.md) for everything to include in your repository.
-- Review the [Evaluation Rubric](./EVALUATION.md) to see what we look for—we care far more about how you think and prioritize than how many features you cram in.
+- Check [SUBMISSION.md](./SUBMISSION.md) for what to include in your repo.
+- Check [EVALUATION.md](./EVALUATION.md) to see how we review submissions.
 
-## The Debrief: 60-Minute Technical Interview
+## What Happens Next: The 60-Minute Interview
 
-If your submission is shortlisted, you will join us for a **60-minute live technical interview**:
+If we move forward after reviewing your repo, we'll set up a **60-minute technical interview**:
 
-- **30 minutes to walk us through your work:** You will demo your application and explain your code, architecture, AI integration, and key tradeoffs.
-- **30 minutes of live technical discussion:** We will dig into follow-up questions and work through an additional requirement together on top of your codebase.
+- **First 30 minutes:** You have the floor to demo your app and walk us through your code. Tell us how you approached the problem, why you built it the way you did, and what you decided to leave out.
+- **Second 30 minutes:** We'll ask follow-up questions and work through a new requirement or small change together in your codebase.
 
-*Be ready to explain and modify any part of the code you submit, regardless of how it was created.*
+Use AI tools as much as you want while building, just make sure you know your code well enough to explain it and change it live.
 
-Good luck—we’re excited to see what you build.
+Good luck. Have fun with it.
