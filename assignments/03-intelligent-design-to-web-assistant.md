@@ -1,50 +1,47 @@
 # Qualified Digital | Applied AI Engineering Assessment
 
-## Challenge: Intelligent Design-to-Web Assistant
+## Challenge 3: Intelligent Design-to-Web Assistant
 
-**Time allocation:** Maximum 4 hours
+**Time limit:** 4 hours max
 
 ### Background
 
-Translating digital designs into functional web experiences requires significant coordination between designers, developers and quality assurance teams.
+Turning a design into a real, working web page takes a lot of back-and-forth between designers, engineers, and QA.
 
-Design artifacts communicate visual intent but may not fully capture implementation requirements, responsive behavior, accessibility considerations, component reusability or technical constraints.
+A mockup shows how something should look, but it rarely spells out responsive behavior, accessibility details, component reuse, or technical edge cases. Engineers end up spending a lot of time interpreting designs, building the UI, and double-checking that it still matches what the designer intended.
 
-As a result, engineering teams spend considerable time interpreting designs, implementing interfaces and validating whether the resulting experience meets the original design intent.
+### What to Build
 
-### Problem statement
+Build an AI-powered web app that helps engineers turn a digital design into a working web experience.
 
-Design and build an AI-powered web application that helps engineering teams translate digital design artifacts into functional web experiences.
+Your app should show how AI can take some of the grunt work out of interpreting designs, pulling out implementation requirements, generating working UI code, or checking an implementation against the original design.
 
-The application should demonstrate how artificial intelligence can reduce the effort involved in interpreting designs, identifying implementation requirements, generating web experiences or validating the resulting implementation.
+We kept this open-ended on purpose. You decide which part of the design-to-dev workflow to tackle, how to approach it, and how to deliver something useful in four hours.
 
-We intentionally leave the problem open-ended. You are expected to determine which aspects of the design-to-development workflow to address, how to approach them and how to deliver a useful experience within the allotted time.
+### What We Expect
 
-### Expectations
+Your app should:
 
-Your solution should:
+- Actually run as a working web application.
+- Accept a design artifact as input (an image, screenshot, wireframe, or public design).
+- Use AI in a way that clearly adds value.
+- Produce a real, usable output that moves the design closer to a working web experience.
+- Make the connection between the original design and the generated output clear.
+- Pay attention to real web engineering and UX basics (like responsiveness, semantics, or accessibility).
+- Show clean, sensible engineering choices.
 
-- Be a functional web application.
-- Accept a digital design artifact as an input, such as an image, screenshot, wireframe or publicly available design.
-- Demonstrate meaningful integration of AI capabilities.
-- Produce a tangible output that contributes to the implementation of a functional web experience.
-- Establish a clear relationship between the original design and the generated output.
-- Consider relevant web engineering and user experience requirements.
-- Demonstrate thoughtful software engineering and architectural decisions.
-
-There are no prescribed programming languages, frameworks, AI models, libraries or cloud platforms. Integration with a specific design platform is not required.
+Use any language, framework, AI model, library, or platform you want. You don't need to integrate with Figma or any specific design tool.
 
 ### Guidelines
 
-- Limit your total effort to four hours.
-- You are encouraged to use AI-assisted development tools.
-- Use publicly available or self-created design artifacts.
-- Respect intellectual property and licensing requirements.
-- Do not include credentials or sensitive information in your submission.
-- Prioritize working functionality over breadth of features.
-- Clearly document assumptions, limitations and incomplete functionality.
+- Cap your time at 4 hours.
+- Feel free to use AI coding tools.
+- Use public or self-created design artifacts, and respect IP and licenses.
+- Don't commit API keys, credentials, or sensitive info.
+- A smaller workflow that works well beats a long list of half-built features.
+- Be upfront about assumptions, limitations, and anything left unfinished.
 
-We are not expecting a production-ready application, pixel-perfect reproduction or a commercially polished interface.
+We aren't expecting a production-ready app, a pixel-perfect clone, or a polished commercial UI.
 
 ### Submission & Evaluation
 
