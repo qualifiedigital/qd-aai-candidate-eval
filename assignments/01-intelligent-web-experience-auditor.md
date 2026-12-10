@@ -1,46 +1,46 @@
 # Qualified Digital | Applied AI Engineering Assessment
 
-## Challenge: Intelligent Web Experience Auditor
+## Challenge 1: Intelligent Web Experience Auditor
 
-**Time allocation:** Maximum 4 hours
+**Time limit:** 4 hours max
 
 ### Background
 
-Organizations invest significantly in building and maintaining digital experiences. However, assessing the quality, effectiveness and technical health of these experiences remains a fragmented and largely manual process.
+Companies spend a lot of time and money building websites, yet checking whether those sites are actually working well is still mostly manual and scattered across different tools.
 
-Teams often rely on multiple tools, manual reviews and individual expertise to identify issues, understand their business impact and determine what actions to take.
+Teams usually bounce between Lighthouse reports, QA checklists, content reviews, and gut instinct to figure out what's broken, why it matters to the business, and what to fix first.
 
-### Problem statement
+### What to Build
 
-Design and build an AI-powered web application that helps organizations evaluate an existing website, identify meaningful opportunities for improvement and provide actionable recommendations.
+Build an AI-powered web app that takes an existing website, evaluates it, spots real opportunities to improve it, and gives clear, actionable recommendations.
 
-The application should demonstrate how artificial intelligence can augment or automate activities traditionally performed by web engineering, quality assurance, content or digital experience teams.
+Your app should show how AI can help with or automate work that web engineers, QA, content, or digital experience teams normally do by hand.
 
-We intentionally leave the problem open-ended. You are expected to determine which aspects of the problem to address, how to approach them and how to deliver a useful experience within the allotted time.
+We kept this open-ended on purpose. You decide which angles of a website audit matter most, how to approach them, and how to deliver something genuinely useful in four hours.
 
-### Expectations
+### What We Expect
 
-Your solution should:
+Your app should:
 
-- Be a functional web application.
-- Operate against at least one real, publicly accessible website that permits the intended analysis.
-- Demonstrate meaningful integration of AI capabilities.
-- Produce actionable findings supported by observable evidence.
-- Provide a usable experience for its intended audience.
-- Demonstrate thoughtful software engineering and architectural decisions.
+- Actually run as a working web application.
+- Work against at least one real, publicly accessible website (one that allows the kind of analysis you're doing).
+- Use AI in a way that clearly adds value to the audit.
+- Back up its findings and recommendations with real evidence from the site.
+- Be easy enough to use for whoever you're building it for.
+- Show clean, sensible engineering choices.
 
-There are no prescribed programming languages, frameworks, AI models, libraries or cloud platforms.
+Use any language, framework, AI model, library, or platform you want.
 
 ### Guidelines
 
-- Limit your total effort to four hours.
-- You are encouraged to use AI-assisted development tools.
-- Use publicly available information and respect website access restrictions.
-- Do not include credentials or sensitive information in your submission.
-- Prioritize working functionality over breadth of features.
-- Clearly document assumptions, limitations and incomplete functionality.
+- Cap your time at 4 hours.
+- Feel free to use AI coding tools.
+- Stick to public information and respect site access rules.
+- Don't commit API keys, credentials, or sensitive info.
+- A smaller workflow that works well beats a long list of half-built features.
+- Be upfront about assumptions, limitations, and anything left unfinished.
 
-We are not expecting a production-ready application or a commercially polished interface.
+We aren't expecting a production-ready app or a polished commercial UI.
 
 ### Submission & Evaluation
 
