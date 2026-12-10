@@ -1,50 +1,48 @@
 # Qualified Digital | Applied AI Engineering Assessment
 
-## Challenge: AI-Powered Incident Investigation
+## Challenge 4: AI-Powered Incident Investigation
 
-**Time allocation:** Maximum 4 hours
+**Time limit:** 4 hours max
 
 ### Background
 
-Organizations operating digital experiences frequently encounter application failures, integration issues, performance degradation and unexpected production behavior.
+When a web app goes down, slows to a crawl, or starts acting strangely in production, figuring out why is rarely straightforward.
 
-Investigating these incidents often requires engineering teams to interpret error messages, review application logs, examine recent changes and correlate information across multiple sources.
+Engineers have to piece together error messages, logs, recent deploys, and half a dozen other clues under time pressure. Most of that work is still manual and leans heavily on whoever has seen a similar failure before.
 
-The investigation process is frequently manual, time-consuming and dependent on the experience of individual engineers. Delays in identifying the underlying problem can negatively affect customer experience and business operations.
+### What to Build
 
-### Problem statement
+Build an AI-powered web app that helps engineers investigate web application incidents.
 
-Design and build an AI-powered web application that helps engineering teams investigate incidents affecting web applications and digital experiences.
+Your app should show how AI can help make sense of incident data, narrow down likely causes, prioritize what to check next, and recommend concrete next steps.
 
-The application should demonstrate how artificial intelligence can assist engineers in interpreting incident information, identifying potential causes, prioritizing investigation activities and recommending appropriate next steps.
+We kept this open-ended on purpose. You decide which part of incident investigation to focus on, how to approach it, and how to deliver something useful in four hours.
 
-We intentionally leave the problem open-ended. You are expected to determine which aspects of incident investigation to address, how to approach them and how to deliver a useful experience within the allotted time.
+### What We Expect
 
-### Expectations
+Your app should:
 
-Your solution should:
+- Actually run as a working web application.
+- Accept incident inputs like error messages, logs, diagnostic data, or a description of what went wrong.
+- Use AI in a way that clearly adds value to the investigation.
+- Surface likely causes and clear, prioritized next steps.
+- Back up its findings with evidence from the incident data provided.
+- Clearly separate what's actually observed in the data from hypotheses or unverified assumptions.
+- Show clean, sensible engineering choices.
 
-- Be a functional web application.
-- Accept incident-related information, such as error messages, application logs, diagnostic data or descriptions of unexpected behavior.
-- Demonstrate meaningful integration of AI capabilities.
-- Identify potential causes and provide actionable investigation recommendations.
-- Support findings with evidence from the available incident information.
-- Distinguish between observed facts, potential causes and unverified assumptions.
-- Demonstrate thoughtful software engineering and architectural decisions.
-
-There are no prescribed programming languages, frameworks, AI models, libraries or cloud platforms. Integration with an existing monitoring or incident management platform is not required.
+Use any language, framework, AI model, library, or platform you want. You don't need to integrate with Datadog, PagerDuty, or any existing monitoring tool.
 
 ### Guidelines
 
-- Limit your total effort to four hours.
-- You are encouraged to use AI-assisted development tools.
-- Use publicly available or self-generated incident data.
-- Do not access production systems or use confidential customer information.
-- Do not include credentials or sensitive information in your submission.
-- Prioritize working functionality over breadth of features.
-- Clearly document assumptions, limitations and incomplete functionality.
+- Cap your time at 4 hours.
+- Feel free to use AI coding tools.
+- Use public or self-generated sample incident data.
+- Never connect to production systems or use real customer data.
+- Don't commit API keys, credentials, or sensitive info.
+- A smaller workflow that works well beats a long list of half-built features.
+- Be upfront about assumptions, limitations, and anything left unfinished.
 
-We are not expecting a production-ready application, autonomous incident remediation or a commercially polished interface.
+We aren't expecting a production-ready app, automated remediation, or a polished commercial UI.
 
 ### Submission & Evaluation
 
