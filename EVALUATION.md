@@ -1,30 +1,28 @@
-# Evaluation Rubric
+# How We Evaluate Submissions
 
-We evaluate every submission around a simple principle: **we are interested in how you think, prioritize, and solve problems—not simply how many features you can implement.**
+We care way more about how you think, prioritize, and solve problems than how many features you can cram into four hours.
 
-All four assignments are assessed across the same core dimensions below, alongside the live technical interview.
+All four assignments are reviewed with the same things in mind:
 
-## Core Evaluation Dimensions
+## What We Look For
 
-| Dimension | What We Look For |
-| --- | --- |
-| **Understanding of the business problem** | Clear scoping of an open-ended problem, focus on real user pain points, and sensible prioritization within the 4-hour limit. |
-| **Effectiveness & appropriateness of AI integration** | AI is used where it genuinely adds value rather than as a gimmick; thoughtful prompting, model/tool choice, and awareness of AI failure modes. |
-| **Evidence, accuracy & reasoning quality** | Outputs are grounded in observable evidence from the input (website, codebase, design, or logs) and clearly separate verified facts from hypotheses or assumptions. |
-| **Software engineering quality** | Readable, well-structured, maintainable code with sensible separation of concerns, clean configuration, and zero leaked secrets. |
-| **Functional correctness & reliability** | The application runs smoothly following your instructions, handles real inputs gracefully, and delivers on the scope you defined. |
-| **Architectural & technical judgment** | Clear rationale for technology choices, pragmatic tradeoffs, and honest documentation of assumptions, limitations, and next steps. |
-| **Usability & practical business value** | A clear, usable experience for the intended audience that produces actionable outputs a team could actually use. |
+- **Problem framing:** These prompts are open-ended on purpose. Did you pick a clear, useful slice of the problem that actually helps the target user?
+- **Smart use of AI:** Does AI genuinely pull its weight here, or is it just bolted on? We look at how you designed prompts, picked models or tools, and handled places where AI can get things wrong.
+- **Grounded outputs:** Are the results backed by real evidence from the input (the site, codebase, design, or logs)? Good solutions separate what was actually observed from guesses or assumptions.
+- **Code quality:** Is the code clean, readable, and easy to follow? Nothing fancy required, just sensible structure and no leaked secrets.
+- **Does it actually work?** Can we follow your instructions, run it on real inputs, and get reliable results?
+- **Engineering judgment:** Do your technical choices make sense for a 4-hour build, and are you honest about the limitations and next steps?
+- **Practical usefulness:** Would an engineer or team actually find the output helpful?
 
-## What We Do Not Penalize You For
+## What Won't Count Against You
 
-- Skipping commercial polish, pixel-perfect styling, or production deployment infrastructure.
-- Choosing a focused slice of the problem and executing it well instead of attempting every possible feature.
-- Using AI coding tools—provided you understand the implementation and can defend and modify it.
+- Skipping visual polish, fancy animations, or production hosting.
+- Cutting scope aggressively so you can ship one solid workflow.
+- Using AI coding assistants, as long as you understand the code and can work in it live.
 
-## Live Technical Interview (60 Minutes)
+## The 60-Minute Technical Interview
 
-Shortlisted candidates are invited to a **60-minute** live technical session:
+Shortlisted candidates join us for an hour:
 
-- **First 30 minutes — Code & Architecture Walkthrough:** You will demo your working application, walk us through your code, explain your design and AI integration choices, and discuss the tradeoffs you made.
-- **Second 30 minutes — Live Discussion & Extension:** We will dive deeper into technical questions and collaborate on responding to an additional requirement or modification to your submission.
+- **30 minutes:** You demo the app and walk us through your code, architecture, and tradeoffs.
+- **30 minutes:** Live Q&A plus a small hands-on change or new requirement in your codebase.
