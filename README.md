@@ -1,6 +1,6 @@
 # Qualified Digital: Applied AI Candidate Evaluations
 
-Good morning, agent.
+Good morning, candidate.
 
 Your mission, should you choose to accept it, is to pick **one** of the four assignments below and build a working AI-powered web app in **4 hours or less**.
 
