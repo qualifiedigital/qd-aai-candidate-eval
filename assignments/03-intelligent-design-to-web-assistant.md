@@ -46,35 +46,6 @@ There are no prescribed programming languages, frameworks, AI models, libraries 
 
 We are not expecting a production-ready application, pixel-perfect reproduction or a commercially polished interface.
 
-### Submission
+### Submission & Evaluation
 
-Please provide:
-
-- A GitHub repository containing the application source code.
-- Instructions for configuring and running the application locally.
-- A brief explanation of your approach and architectural decisions.
-- The original design artifact used to demonstrate the application, or a link to it.
-- Evidence of the application successfully processing the design and producing an output.
-- A summary of how AI was used within the application and during development.
-- A brief description of what you would improve with additional time.
-
-### Technical discussion
-
-Shortlisted candidates will be invited to demonstrate their application, explain their implementation, discuss technical tradeoffs and respond to an additional requirement during a live technical session.
-
-Be prepared to explain and modify the code you submit, regardless of how it was created.
-
-### Evaluation
-
-We will evaluate your submission based on:
-
-- Understanding of the business problem.
-- Effectiveness and appropriateness of AI integration.
-- Interpretation of design intent.
-- Quality and usefulness of the generated output.
-- Software engineering quality.
-- Functional correctness and reliability.
-- Architectural and technical judgment.
-- Usability and practical business value.
-
-We are interested in how you think, prioritize and solve problems, not simply how many features you can implement.
+See [SUBMISSION.md](../SUBMISSION.md) for what to include in your repository, and [EVALUATION.md](../EVALUATION.md) for how we review submissions and what to expect in the 60-minute technical interview.
